@@ -21,5 +21,3 @@ product3 = product("Tablet", "T789", 300, 15)
 product1.print_product_details()
 product2.print_product_details()
 product3.print_product_details()
-
-
